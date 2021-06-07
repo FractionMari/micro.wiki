@@ -5,7 +5,7 @@ The pink dot's id inn App 1 is "myAnimation". This element is declared as "elem"
 let elem = document.getElementById("myAnimation"); 
 ```
 
-  This javascript snippet shows how the accelerometer values decides the position of the element:
+  This javascript snippet below shows how the accelerometerIncludingGravity values decides the position of the element. Read more about the handle motion events [here](https://github.com/FractionMari/micro/wiki/Handle-Motion-variables).
 
 ``` javascript
     // multiplying with 5 to get values from 0-100
@@ -17,7 +17,7 @@ let elem = document.getElementById("myAnimation");
     elem.style.left = xDotValues + 'px'; 
 ```
 
-Note that the accelerationIncludingGravity values are scaled to values between 0-100 and 0-80. This is to make the dot only move inside the area that covers window of the microwave oven, to get the impression that the dot is locked inside the microwave oven. Read more about the handle motion events [here](https://github.com/FractionMari/micro/wiki/Handle-Motion-variables).
+Note that the accelerationIncludingGravity values are scaled to values between 0-100 and 0-80. This is to make the dot only move inside the area that covers window of the microwave oven, to get the impression that the dot is locked inside the microwave oven. 
 
 In the html, the element (note, now it is called myAnimation) is placed in a container, that overlaps with the image of the micro wave oven: 
 
