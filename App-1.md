@@ -61,7 +61,7 @@ color: white;
 
 ## Help button
 
-The help button includes the information that the user needs to understand how to use the app. The button is formed as a collapsible, that opens and closes when it is pressed.
+The help button includes the information that the user needs to understand how to use the app. The button is formed as a collapsible, that opens and closes when it is pressed. The code for the collapsible was borrowed from [w3scools.com.](https://www.w3schools.com/howto/howto_js_collapsible.asp)
 
 ``` html
 <button type="button" class="collapsible" id="helpButton">?</button>
