@@ -104,13 +104,13 @@ This snippet of javascript code is included to make the collapsible work:
 
 <a id="effects">
 
-## Effect 1
+## Effects
 
 The effect buttons are created so you can connect and disconnect the synth with the effects by clicking the same button. 
 The three effects used are 
-- ping pong delay (button 1)
-- autoWah (button2)
-- phaser (button3).
+- ping pong delay (effectButton1)
+- autoWah (effectButton2)
+- phaser (effectButton3).
 
 The effects are taken from the [Tone.js](https://tonejs.github.io/) library. Read more about the use of Tone.js in our <a href="Tone.js">Tone.js page.</a>
  
@@ -139,3 +139,65 @@ document.getElementById("effectButton1").addEventListener("click", function(){
 
 </a> 
 
+
+<a id="synth_onoff">
+
+## Synth on/off button
+
+The Synth on/off button let you switch between two different synths and turn it off. At the same time, this button activates the handlemotion event on the page. Read more about the handle motion events <a href="Handle-Motion-variables">here</a>. 
+
+The two synths that you can select between are instruments from the [Tone.js](https://tonejs.github.io/) library: a FMSynth and a DuoSynth.
+
+```javascript
+const synth = new Tone.FMSynth().connect(gainNode);
+const synth2 = new Tone.DuoSynth().connect(gainNode);
+```
+
+``` javascript
+ document.getElementById("button1").addEventListener("click", function(){
+
+    // Request permission for iOS 13+ devices
+    if (
+      DeviceMotionEvent &&
+      typeof DeviceMotionEvent.requestPermission === "function"
+    ) {
+      DeviceMotionEvent.requestPermission();
+    }
+    
+    
+    if(this.className == 'is-playing'){
+      this.className = "";
+      this.innerHTML = "Synth: OFF"
+      synth.triggerRelease();
+      synth2.triggerRelease();
+      window.removeEventListener("devicemotion", handleMotion);
+      is_running = false;
+
+  
+    }else if (this.className == 'is-playing2')
+        
+    {
+
+      this.className = "is-playing";
+      this.innerHTML = "Synth 2: ON";
+      synth.triggerRelease();
+      synth2.triggerAttack("C4"); 
+      window.addEventListener("devicemotion", handleMotion);
+      is_running = true;  
+  
+    }else{
+
+      this.className = "is-playing2";
+      this.innerHTML = "Synth 1: ON";
+      synth2.triggerRelease();
+      synth.triggerAttack("C4"); 
+      window.addEventListener("devicemotion", handleMotion);
+      is_running = true;    
+  
+    }}
+    );
+```
+
+
+
+</a>
