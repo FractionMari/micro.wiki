@@ -1,7 +1,7 @@
 <img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/micro1diagram.png" width="70%"></img> 
 
 ### More
-* <a href="top_navigator">Top navigator</a>
+* <a href="#top_navigator">Top navigator</a>
 * Help button
 * Effect 1
 * Effect 2
@@ -15,7 +15,7 @@
 
 ## Top Navigator
 
-The menu is a top navigator to easily be able to switch between the apps. The active tab classed as "active" and will appear in a different colour. 
+The top navigator menu to easily be able to switch between the apps. The active tab classed as "active" and will appear in a different colour. 
 
 ``` html
  <div class="topnav">
