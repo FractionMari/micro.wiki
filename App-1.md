@@ -112,7 +112,7 @@ The three effects used are
 - autoWah (button2)
 - phaser (button3).
 
-The effects are taken from the [Tone.js](https://tonejs.github.io/) library. Read more about the use of Tone.js in our <a href="tonejs">Tone.js page.</a>
+The effects are taken from the [Tone.js](https://tonejs.github.io/) library. Read more about the use of Tone.js in our <a href="Tone.js">Tone.js page.</a>
  
 ``` javascript
 document.getElementById("effectButton1").addEventListener("click", function(){
