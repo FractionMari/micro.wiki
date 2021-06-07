@@ -1,0 +1,1 @@
+<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/micro1diagram.png" width="60%"></img> 
