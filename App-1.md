@@ -58,7 +58,8 @@ color: white;
 
 
 <a id="help_button">
-##Help button
+
+## Help button
 
 The help button includes the information that the user needs to understand how to use the app. The button is formed as a collapsible, that opens and closes when it is pressed.
 
