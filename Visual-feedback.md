@@ -66,4 +66,16 @@ In the CSS, the width and height and position of the container has been matced w
 
 ```
 
-Back to the javascript code: 
+Back to the javascript code. The opacity of the pink dot is decided by the amount of energy that is forced upon the phone. Just as the gain of the sound decreases the more the phone is moved, the visibility of the dot will decrease. The opposite effect will occur if the "inverse" button is activated. 
+
+``` javascript
+    // and visual feedback indicated by the opacity of the element in GUI
+    if (inverse == false)
+    gainNode.gain.rampTo(newAcc2, 0.1),
+    elem.style.opacity = newAcc2;
+    else
+    // more smooth change of volume:
+    gainNode.gain.rampTo(newAcc, 0.1),
+    elem.style.opacity = newAcc;
+
+```
