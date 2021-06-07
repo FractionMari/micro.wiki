@@ -1,3 +1,5 @@
+<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/dot.gif" width="30%"></img>
+
 All of the three apps comes with some kind of visual feedback: a pink dot that moves in the same direction as the user tilts the phone. The code for this is made with a combination of html, css and javascript
 
 The pink dot's id inn App 1 is "myAnimation". This element is declared as "elem" in the Javascript code:
