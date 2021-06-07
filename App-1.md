@@ -3,12 +3,11 @@
 ### More
 * <a href="#top_navigator">Top navigator</a>
 * <a href="#help_button">Help button</a> 
-* Effect 1
-* Effect 2
-* Effect 3
-* Synth on/off
-* Inverse button
-* Scale
+* <a href="#effects">Effect buttons</a> 
+* <a href="#synth_onoff">Synth on/off</a> 
+* <a href="#inverse_button">Inverse button</a> 
+* <a href="#scale">Scale</a> 
+
 
 
 <a id="top_navigator">
@@ -101,3 +100,42 @@ This snippet of javascript code is included to make the collapsible work:
           </script>
 ```
 </a>
+
+
+<a id="effects">
+
+## Effect 1
+
+The effect buttons are created so you can connect and disconnect the synth with the effects by clicking the same button. 
+The three effects used are 
+- ping pong delay (button 1)
+- autoWah (button2)
+- phaser (button3).
+
+The effects are taken from the [Tone.js](https://tonejs.github.io/) library. Read more about the use of Tone.js in our <a href="tonejs">Tone.js page.</a>
+ 
+``` javascript
+document.getElementById("effectButton1").addEventListener("click", function(){
+
+  if (this.className == 'is-playing')
+    
+  {
+    this.className = "";
+    this.innerHTML = "FX1: OFF";
+    synth.disconnect(pingPong);
+    synth2.disconnect(pingPong);
+
+
+  }else{
+    this.className = "is-playing";
+    this.innerHTML = "FX1: ON"
+    synth.connect(pingPong);
+    synth2.connect(pingPong);
+
+
+}}
+); 
+```
+
+</a> 
+
