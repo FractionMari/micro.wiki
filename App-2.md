@@ -24,3 +24,30 @@ As in App 1, the top navigator menu is made to easily be able to switch between 
 ```
 See [App 1](https://github.com/FractionMari/micro/wiki/App-1/#top-navigator) for more information.
 
+
+<a id="help_button">
+
+## Help button
+
+The help button includes the information that the user needs to understand how to use the app. The button is formed as a collapsible, that opens and closes when it is pressed. The code for the collapsible was borrowed from [w3scools.com.](https://www.w3schools.com/howto/howto_js_collapsible.asp)
+
+``` html
+<button type="button" class="collapsible" id="helpButton">?</button>
+
+    <div class="content">
+      <p>How to use this app:
+          <div class="dots">
+    
+            <li> This app must be used on a phone/tablet</li>
+            <li> Press button below to start </li>
+            <li> Tilt your phone to activate/deactivate random loops</li>
+            <li> Tilt your phone to control effects</li>
+            <li> The speed of the loop goes down when you move your phone. </li>
+            <li> Use the Inverse button to get the opposite effect. </li>
+      </div>
+      </p>
+    </div> 
+```
+
+See [App 1](https://github.com/FractionMari/micro/wiki/App-1/#help-button) for more information.
+</a>
