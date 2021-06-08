@@ -197,7 +197,46 @@ const synth2 = new Tone.DuoSynth().connect(gainNode);
     }}
     );
 ```
-
-
-
 </a>
+
+
+
+<a id="inverse_button">
+
+## Inverse button
+
+The inverse button gives the variable _inverse_ a boolean value of false or true. By default, inverse is set to _true_, and the Inverse button is _on_. Inverse means that the mapping of the gain, among others, is opposite of the more common and intuitive way of thinking about gain; i.e. that the gain will increase if you put in more energy. The inverted mapping can be turned off and on by clicking this button.
+
+``` javascript
+
+    // Switch between inverted and non-inverted volume-control, 
+    // and visual feedback indicated by the opacity of the element in GUI
+    if (inverse == false)
+    gainNode.gain.rampTo(newAcc2, 0.1),
+    elem.style.opacity = newAcc2;
+    else
+    // more smooth change of volume:
+    gainNode.gain.rampTo(newAcc, 0.1),
+    elem.style.opacity = newAcc;
+
+  document.getElementById("button2").addEventListener("click", function(){
+  
+    if(this.className == 'is-playing'){
+      this.className = "";
+      this.innerHTML = "Inverse: ON"
+      inverse = true;
+  
+    }else{
+      this.className = "is-playing";
+      this.innerHTML = "Inverse: OFF";
+      inverse = false;
+  
+    }}
+    ); 
+```
+
+</a> 
+
+
+<a id="scale">
+Scale</a> 
