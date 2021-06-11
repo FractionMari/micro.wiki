@@ -12,7 +12,7 @@
 
 <a id="brief_description">
 
-### Brief Description version 1.0
+## Brief Description version 1.0
 
 **Input:**
 
