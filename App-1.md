@@ -1,6 +1,8 @@
 <img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/micro1diagram.png" width="70%"></img> 
 
-### More
+
+### Content
+* <a href="#brief_description">Brief Description version 1.0</a>
 * <a href="#top_navigator">Top navigator</a>
 * <a href="#help_button">Help button</a> 
 * <a href="#effects">Effect buttons</a> 
@@ -8,6 +10,43 @@
 * <a href="#inverse_button">Inverse button</a> 
 * <a href="#scale">Scale</a> 
 
+<a id="brief_description">
+
+### Brief Description version 1.0
+
+**Input:**
+
+event.accelerationIncludingGravity + event.acceleration
+
+**Sound Engine:**
+
+<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/audioDiagram.png" width="40%"></img> 
+
+```javascript
+
+const gainNode = new Tone.Gain().toDestination();
+const pingPong = new Tone.PingPongDelay("4n", 0.2).connect(gainNode);
+const phaser = new Tone.Phaser().connect(gainNode);
+const autoWah = new Tone.AutoWah(50, 6, -30).connect(gainNode);
+const synth = new Tone.FMSynth().connect(gainNode);
+const synth2 = new Tone.DuoSynth().connect(gainNode);
+
+```
+
+**Visual Feedback:**
+
+A pink dot which moves inside the “microwave oven” in sync with the tilting of the phone. The dot’s opacity is mapped to the gain volume of the synth.
+
+**Control:**
+
+* Button to start/stop the handle motion events + synth engine. Also switch to alternative synth instrument.
+* Button to switch between inverted and non-inverted mapping mode
+* Button to switch between 3 different scales: Diatonic, Pentatone and Whole tone
+* 3 buttons to connect/disconnect synth engine with 3 different effects
+* Sensor control: Pitch is on the y axis, control of effects on the y axis. Gain of synth is decided by the total amount of movement.
+
+
+</a>
 
 
 <a id="top_navigator">
