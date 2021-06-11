@@ -21,13 +21,13 @@ event.accelerationIncludingGravity + event.acceleration
 
 **Visual Feedback:**
 
-A pink dot which moves inside the “microwave oven” in sync with the tilting of the phone. The dot’s opacity is mapped to the gain volume of the synth.
+A pink dot which moves inside the “microwave oven” in sync with the tilting of the phone. The dot’s opacity is mapped to the speed of movement.
 
 **Control:**
 
 * Button to start handle motion events and starting the Tone.Transport
 * Button to switch between inverted and non-inverted mapping mode
-* Sensor control: The orientation of the phone controls the values of the effects, as well as the activation of the three different patterns.
+* Sensor control: The orientation of the phone controls the values of the effects, as well as the activation of the three different patterns. The movement speed is mapped to the tempo of the random loops.
 
 
 </a>
