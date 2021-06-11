@@ -1,11 +1,36 @@
 <img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/micro2diagram.png" width="70%"></img> 
 
-### More
+### Content
+* <a href="#brief_description">Brief Description version 1.0</a>
 * <a href="#top_navigator">Top navigator</a>
 * <a href="#help_button">Help button</a> 
 * <a href="#start">Start button</a> 
 * <a href="#inverse_button">Inverse button</a> 
 
+<a id="brief_description">
+
+### Brief Description version 1.0
+
+**Input:**
+
+event.accelerationIncludingGravity + event.acceleration
+
+**Sound Engine:**
+
+<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/audio2Diagram.png" width="40%"></img> 
+
+**Visual Feedback:**
+
+A pink dot which moves inside the “microwave oven” in sync with the tilting of the phone. The dot’s opacity is mapped to the gain volume of the synth.
+
+**Control:**
+
+* Button to start handle motion events and starting the Tone.Transport
+* Button to switch between inverted and non-inverted mapping mode
+* Sensor control: The orientation of the phone controls the values of the effects, as well as the activation of the three different patterns.
+
+
+</a>
 
 <a id="top_navigator">
 
@@ -114,6 +139,18 @@ pattern3.mute = true;
 Inside the handleMotion(event) function, the patterns are turned on and off with if and else if statements, deciding thresholds for when the patterns will be muted and not. The orientation of the phone (here given as the variables yDotValues and xDotValues), are giving these thresholds:
 
 ``` javascript
+
+        // multiplying with 6 to get values from 0-120
+        let xDotValues = (((event.accelerationIncludingGravity.x * -1) + 10) * 6);
+        // multiplying with 3 to get values from 0-60
+        let yDotValues = ((event.accelerationIncludingGravity.y  + 10) * 3);
+        
+        //effects:
+        phaser.baseFrequency.value = 100;
+        phaser.frequency.value = xDotValues;
+        phaser.octaves = (yDotValues / 10);
+        pingPong.feedback.value = (xDotValues / 200);
+
         // On and off Pattern1
         if ((yDotValues < 30) && (xDotValues < 30))
         pattern.mute = false;
