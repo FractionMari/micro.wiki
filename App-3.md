@@ -145,6 +145,8 @@ The effects are taken from the [Tone.js](https://tonejs.github.io/) library. Rea
 
 ## Press to start/ Loops button
 
+</a>
+
 
 <a id="inverse_button">
 
