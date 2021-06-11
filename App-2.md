@@ -196,4 +196,24 @@ When the button is pressed, the Tone.Transport is activated:
 </a> 
 
 
+<a id="inverse_button">
 
+## Inverse button
+
+The inverse button gives the variable _inverse_ a boolean value of false or true. By default, inverse is set to _true_, and the Inverse button is _on_. In this version of the micro apps, the BPM (beats per minute) of the Tone pattern sequence is mapped to the speed of movement. When the inverse variable is set to true, BPM will decrease according to the amount of movement which is forced upon the phone. 
+
+``` javascript
+
+    // Switch between inverted and non-inverted volume-control, 
+    // and visual feedback indicated by the opacity of the element in GUI
+    if (inverse == false)
+    //gainNode.gain.rampTo(newAcc2, 0.1),
+    Tone.Transport.bpm.rampTo(tempo2, 0.5),
+    elem.style.opacity = newAcc2;
+    else
+    // more smooth change of volume:
+    //gainNode.gain.rampTo(newAcc, 0.1),
+    Tone.Transport.bpm.rampTo(tempo, 0.5),
+    elem.style.opacity = newAcc;
+```
+</a> 
