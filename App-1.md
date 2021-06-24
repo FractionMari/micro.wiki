@@ -20,7 +20,7 @@ event.accelerationIncludingGravity + event.acceleration
 
 **Sound Engine:**
 
-<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/audioDiagram.png" width="40%"></img> 
+<img src="https://github.com/FractionMari/micro/blob/version2/wiki/assets/audioDiagram.png" width="50%"></img> 
 
 ```javascript
 
