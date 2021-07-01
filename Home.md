@@ -7,7 +7,8 @@ The prototypes are written in JavaScript/HTML/CSS and must be opened on android 
 
 Demonstration video: 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/G6kqDY6w_q8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Alt text](https://img.youtube.com/vi/G6kqDY6w_q8/0.jpg)](https://www.youtube.com/embed/G6kqDY6w_q8)
+
 
 The Micro Apps are still under development. In this wiki, documentation about usage and code will be updated.
 
